@@ -1,0 +1,26 @@
+{
+  "id": "ricochet-rumpus",
+  "name": "Ricochet (Rumpus)",
+  "url": "https://rumpus.party/games/ricochet",
+  "description": "Drive toy tanks in a shrinking hedge maze. Bounce marbles around corners to knock out rivals and score points.",
+  "status": "live",
+  "categories": [
+    "arcade-physics",
+    "party"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 12,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://rumpus.party/opengraph-image.png?opengraph-image.3_vmzwudou6bu.png"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "top-billing",
+  "name": "Top Billing",
+  "url": "https://caperarcade.com/top-billing/",
+  "description": "Swing on circus trapezes and steal the gold spotlight sash. Keep it while rivals try to knock it away.",
+  "status": "live",
+  "categories": [
+    "party",
+    "arcade-physics"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 4,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "partly"
+  },
+  "privateRoom": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "openguessr",
+  "name": "OpenGuessr",
+  "url": "https://www.openguessr.com/",
+  "description": "Read signs and road markings to place a pin on Street View. Play community maps and custom challenges.",
+  "status": "live",
+  "categories": [
+    "words-trivia",
+    "puzzle-typing"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 500,
+    "source": "site"
+  },
+  "checks": {
+    "round": "partly",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://openguessr.com/img/og-image.jpg"
+}

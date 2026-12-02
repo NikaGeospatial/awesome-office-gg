@@ -1,0 +1,26 @@
+{
+  "id": "panic-pit",
+  "name": "Panic Pit",
+  "url": "https://panicpit.com/play",
+  "description": "Race across crocodile rivers and dodge crumbling floors in short party minigames. Six free games rotate weekly.",
+  "status": "live",
+  "categories": [
+    "party",
+    "arcade-physics"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 16,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "partly",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://panicpit.com/og-1200x630.jpg?v=8"
+}

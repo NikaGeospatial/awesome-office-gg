@@ -1,0 +1,25 @@
+{
+  "id": "one-night-ultimate-werewolf",
+  "name": "One Night Ultimate Werewolf",
+  "url": "https://netgames.io/games/onu-werewolf/",
+  "description": "Swap roles in secret overnight, then debate who actually woke up as a werewolf before one final vote.",
+  "status": "live",
+  "categories": [
+    "social-deduction",
+    "party"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 3,
+    "max": 29,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "partly"
+  },
+  "privateRoom": true
+}

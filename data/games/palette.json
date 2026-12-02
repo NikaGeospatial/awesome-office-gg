@@ -1,0 +1,27 @@
+{
+  "id": "palette",
+  "name": "PALETTE",
+  "url": "https://playroom-game.com/palette/en/",
+  "description": "Describe a hidden color in one phrase. Score as a team by picking the exact shade or its closest neighbors.",
+  "status": "live",
+  "categories": [
+    "co-op",
+    "party",
+    "puzzle-typing"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 8,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://playroom-game.com/palette/en/opengraph-image.png"
+}

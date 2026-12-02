@@ -1,0 +1,27 @@
+{
+  "id": "somewhere",
+  "name": "Somewhere",
+  "url": "https://tableparty.io/worldguess",
+  "description": "Pin five Street View locations. Play head-to-head as a group, or agree on one shared pin in co-op.",
+  "status": "live",
+  "categories": [
+    "words-trivia",
+    "co-op"
+  ],
+  "platforms": [
+    "browser",
+    "phone"
+  ],
+  "players": {
+    "min": 1,
+    "max": 12,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "partly",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://tableparty.io/art/share/og-worldguess.png?v=ac7ab131"
+}

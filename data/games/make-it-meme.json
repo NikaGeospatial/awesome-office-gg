@@ -1,0 +1,27 @@
+{
+  "id": "make-it-meme",
+  "name": "Make it Meme",
+  "url": "https://makeitmeme.com/",
+  "description": "Caption random meme templates and vote on the funniest takes in a private lobby with Family-Friendly Mode.",
+  "status": "live",
+  "categories": [
+    "party",
+    "words-trivia"
+  ],
+  "platforms": [
+    "browser",
+    "phone"
+  ],
+  "players": {
+    "min": 2,
+    "max": 30,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://makeitmeme.com/header.webp"
+}

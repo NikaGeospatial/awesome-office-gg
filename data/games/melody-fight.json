@@ -1,0 +1,27 @@
+{
+  "id": "melody-fight",
+  "name": "Melody Fight: Music Bluff",
+  "url": "https://melodyfight.com/game/music-bluff",
+  "description": "Hear a song clip, invent a fake artist, and vote for the real performer among your friends' guesses.",
+  "status": "live",
+  "categories": [
+    "words-trivia",
+    "social-deduction",
+    "party"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 3,
+    "max": 8,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://melodyfight.com/og-image.jpg?v=2"
+}

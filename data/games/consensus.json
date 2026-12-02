@@ -1,0 +1,26 @@
+{
+  "id": "consensus",
+  "name": "Consensus",
+  "url": "https://superglue.games/games/consensus/",
+  "description": "Negotiate as a group while pursuing your own secret agenda. Without a strict majority, nobody scores.",
+  "status": "live",
+  "categories": [
+    "party",
+    "social-deduction"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 3,
+    "max": 8,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "partly",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://superglue.games/covers/consensus.webp"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "lowest-unique",
+  "name": "Lowest Unique",
+  "url": "https://rumpus.party/games/lowest-unique",
+  "description": "Pick a number in secret. Duplicate picks are eliminated, and the lowest number that nobody else picked wins.",
+  "status": "live",
+  "categories": [
+    "party",
+    "strategy"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 12,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://rumpus.party/opengraph-image.png?opengraph-image.3_vmzwudou6bu.png"
+}

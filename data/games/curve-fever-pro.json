@@ -1,0 +1,25 @@
+{
+  "id": "curve-fever-pro",
+  "name": "Curve Fever Pro",
+  "url": "https://curvefever.pro/",
+  "description": "Steer a ship that leaves a trail behind it. Box in rivals without crossing a line, and use powers to steal points.",
+  "status": "live",
+  "categories": [
+    "arcade-physics",
+    "strategy"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 10,
+    "source": "site"
+  },
+  "checks": {
+    "round": "partly",
+    "free": "partly",
+    "easy": "partly"
+  },
+  "privateRoom": true
+}

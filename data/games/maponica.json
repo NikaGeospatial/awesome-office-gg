@@ -1,0 +1,25 @@
+{
+  "id": "maponica",
+  "name": "Maponica: CityGuesser",
+  "url": "https://maponica.com/city-guesser?play=1",
+  "description": "Watch real walking-tour footage and race to pin the city before time runs out. Rooms fit up to 250.",
+  "status": "live",
+  "categories": [
+    "words-trivia",
+    "party"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 1,
+    "max": 250,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true
+}

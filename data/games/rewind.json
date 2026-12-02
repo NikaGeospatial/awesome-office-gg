@@ -1,0 +1,26 @@
+{
+  "id": "rewind",
+  "name": "Rewind",
+  "url": "https://towncord.com/rewind",
+  "description": "Copy a backwards voice clip, then hear your own attempt played forwards and guess the original phrase. Mic required.",
+  "status": "live",
+  "categories": [
+    "party",
+    "words-trivia"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 8,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://towncord.com/og/rewind.jpg"
+}

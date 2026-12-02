@@ -1,0 +1,26 @@
+{
+  "id": "flager",
+  "name": "Flager",
+  "url": "https://games.okhten.com/games/flager",
+  "description": "Name a country's flag as it slowly sharpens from pixels. Everyone races the same flags and clock.",
+  "status": "live",
+  "categories": [
+    "words-trivia",
+    "party"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 1,
+    "max": 20,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://games.okhten.com/games/flager/opengraph-image?cc86eb8d94aa56f9"
+}
