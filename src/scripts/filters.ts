@@ -1,10 +1,14 @@
 import { suggestIssueUrl } from "../lib/format";
+import { fitsPlayerRange, type PlayerRange } from "../lib/game-picker";
+import { setupGamePicker } from "./game-picker";
+import { setupTeamSize } from "./team-size";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel);
 const $$ = <T extends HTMLElement>(sel: string) => Array.from(document.querySelectorAll<T>(sel));
 
 const cards = $$(".card");
-const state = { cat: "all", plat: "all", status: "all", q: "", n: 0 };
+const state = { cat: "all", plat: "all", status: "all", q: "", players: null as PlayerRange | null };
+const updatePicker = setupGamePicker(cards);
 
 function matches(el: HTMLElement): boolean {
   const cats = (el.dataset.cats ?? "").split(" ");
@@ -16,7 +20,7 @@ function matches(el: HTMLElement): boolean {
     (state.plat === "all" || plats.includes(state.plat)) &&
     (state.status === "all" || el.dataset.status === state.status) &&
     (el.dataset.text ?? "").includes(state.q) &&
-    (!state.n || (min <= state.n && state.n <= max))
+    (!state.players || fitsPlayerRange({ min, max }, state.players))
   );
 }
 
@@ -34,11 +38,11 @@ function apply() {
   if (count) {
     count.textContent =
       `${main} game${main === 1 ? "" : "s"}` +
-      (state.n ? ` for ${state.n} players` : "") +
       (hof ? ` + ${hof} in the Hall of Fame` : "");
   }
   const empty = $("#empty");
   if (empty) empty.hidden = main + hof > 0;
+  updatePicker();
 }
 
 for (const btn of $$<HTMLButtonElement>("button[data-group]")) {
@@ -55,11 +59,10 @@ $<HTMLInputElement>("#q")?.addEventListener("input", (e) => {
   state.q = (e.target as HTMLInputElement).value.trim().toLowerCase();
   apply();
 });
-$<HTMLInputElement>("#n")?.addEventListener("input", (e) => {
-  state.n = parseInt((e.target as HTMLInputElement).value, 10) || 0;
+setupTeamSize((players) => {
+  state.players = players;
   apply();
 });
-apply();
 
 // "Suggest a game" form: builds a prefilled GitHub issue link (no data is sent anywhere else).
 const link = $<HTMLAnchorElement>("#sg-link");

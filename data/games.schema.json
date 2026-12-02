@@ -140,6 +140,9 @@
     "image": {
       "type": "string"
     },
+    "gameplayGif": {
+      "type": "string"
+    },
     "logo": {
       "type": "string"
     }

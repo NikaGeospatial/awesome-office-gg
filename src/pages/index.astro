@@ -1,5 +1,7 @@
 ---
 import GameCard from "../components/GameCard.astro";
+import GamePicker from "../components/GamePicker.astro";
+import { playerStops } from "../lib/game-picker";
 import { loadGames } from "../lib/games";
 import { CATEGORIES, PLATFORMS, STATUSES } from "../lib/schema";
 import { REPO, REPO_URL, SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE } from "../lib/site";
@@ -9,7 +11,9 @@ import "../styles/global.css";
 const games = loadGames();
 const main = games.filter((g) => !g.hallOfFame);
 const hof = games.filter((g) => g.hallOfFame);
-const biggest = Math.max(...games.map((g) => g.players.max));
+const stops = playerStops(games.map((g) => g.players));
+const lastStop = stops.length - 1;
+const largestGroup = stops[lastStop]?.toLocaleString("en");
 const usedStatuses = (Object.keys(STATUSES) as (keyof typeof STATUSES)[]).filter((s) => games.some((g) => g.status === s));
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const canonical = new URL(base + "/", Astro.site).toString();
@@ -61,7 +65,7 @@ const sample = `data/games/bonk-io.json
         <p class="l">A hand-picked list of online games for office game hours. Open a link, share the room, start playing.</p>
         <a class="btn red" href="#games">Pick a game</a> &nbsp; <a class="btn" href="#suggest">Suggest one</a>
         <p class="mono stat">
-          <b>{games.length}</b> games · <b>{main.length}</b> on the main list · fits teams of <b>2 to {biggest.toLocaleString("en-US")}</b>
+          <b>{games.length}</b> games · <b>{main.length}</b> on the main list · fits teams of <b>2 to {largestGroup}</b>
         </p>
       </div>
 
@@ -85,28 +89,42 @@ const sample = `data/games/bonk-io.json
       <section id="games">
         <h2>The games</h2>
         <p class="sub">Check marks: ✓ passes · ~ partly · ✗ doesn't. Player counts marked ≈ are approximate.</p>
-        <div class="panel">
-          <div class="row">
+        <div class="game-controls">
+          <div class="panel">
             <input class="search" id="q" type="search" placeholder="Search games…" aria-label="Search games" />
-            <label class="mono small">Team size <input class="num" id="n" type="number" min="1" placeholder="e.g. 9" /></label>
-          </div>
-          <div class="seg" role="group" aria-label="Genre">
-            <em>Genre:</em>
-            <button class="pillb" type="button" data-group="cat" data-value="all" aria-pressed="true">All</button>
-            {Object.entries(CATEGORIES).map(([id, label]) => <button class="pillb" type="button" data-group="cat" data-value={id} aria-pressed="false">{label}</button>)}
-          </div>
-          <div class="row">
-            <div class="seg" role="group" aria-label="Platform">
-              <em>Where:</em>
-              <button class="pillb" type="button" data-group="plat" data-value="all" aria-pressed="true">All</button>
-              {Object.entries(PLATFORMS).map(([id, label]) => <button class="pillb" type="button" data-group="plat" data-value={id} aria-pressed="false">{label}</button>)}
+            <div class="team-size" id="team-size" role="group" aria-labelledby="team-label" data-stops={stops.join(",")} hidden>
+              <div class="team-heading">
+                <strong id="team-label">Team size</strong>
+                <output for="team-min team-max" aria-live="off">Any size</output>
+                <button class="team-reset" id="team-reset" type="button" disabled>Reset</button>
+              </div>
+              <div class="team-slider">
+                <div class="team-track" aria-hidden="true"></div>
+                <input id="team-min" type="range" min="0" max={lastStop} value="0" aria-label="Minimum team size" aria-describedby="team-help" />
+                <input id="team-max" type="range" min="0" max={lastStop} value={lastStop} aria-label="Maximum team size" aria-describedby="team-help" />
+              </div>
+              <div class="team-scale mono" aria-hidden="true"><span>1</span><span>{largestGroup}</span></div>
+              <p id="team-help">Games must fit every headcount in your range.</p>
             </div>
-            <div class="seg" role="group" aria-label="Status">
-              <em>Status:</em>
-              <button class="pillb" type="button" data-group="status" data-value="all" aria-pressed="true">All</button>
-              {usedStatuses.map((s) => <button class="pillb" type="button" data-group="status" data-value={s} aria-pressed="false">{STATUSES[s]}</button>)}
+            <div class="seg" role="group" aria-label="Genre">
+              <em>Genre:</em>
+              <button class="pillb" type="button" data-group="cat" data-value="all" aria-pressed="true">All</button>
+              {Object.entries(CATEGORIES).map(([id, label]) => <button class="pillb" type="button" data-group="cat" data-value={id} aria-pressed="false">{label}</button>)}
+            </div>
+            <div class="row">
+              <div class="seg" role="group" aria-label="Platform">
+                <em>Where:</em>
+                <button class="pillb" type="button" data-group="plat" data-value="all" aria-pressed="true">All</button>
+                {Object.entries(PLATFORMS).map(([id, label]) => <button class="pillb" type="button" data-group="plat" data-value={id} aria-pressed="false">{label}</button>)}
+              </div>
+              <div class="seg" role="group" aria-label="Status">
+                <em>Status:</em>
+                <button class="pillb" type="button" data-group="status" data-value="all" aria-pressed="true">All</button>
+                {usedStatuses.map((s) => <button class="pillb" type="button" data-group="status" data-value={s} aria-pressed="false">{STATUSES[s]}</button>)}
+              </div>
             </div>
           </div>
+          <GamePicker />
         </div>
         <p class="count" id="count" aria-live="polite">{main.length} games</p>
         <div class="grid" id="grid">
