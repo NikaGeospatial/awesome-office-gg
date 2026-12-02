@@ -1,0 +1,27 @@
+{
+  "id": "palette",
+  "name": "PALETTE",
+  "url": "https://playroom-game.com/palette/en/",
+  "description": "Give clues for a secret color. The team scores by picking shades close to the target and to one another.",
+  "status": "live",
+  "categories": [
+    "co-op",
+    "party",
+    "puzzle-typing"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 8,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://playroom-game.com/palette/en/opengraph-image.png"
+}

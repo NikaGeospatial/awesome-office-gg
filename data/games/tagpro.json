@@ -1,0 +1,26 @@
+{
+  "id": "tagpro",
+  "name": "TagPro",
+  "url": "https://tagpro.koalabeast.com/groups",
+  "description": "Roll a ball through obstacles to capture flags with your team. Custom maps and a long-running competitive scene.",
+  "status": "live",
+  "categories": [
+    "arcade-physics",
+    "co-op"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 4,
+    "max": 8,
+    "source": "approx"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "partly",
+    "easy": "partly"
+  },
+  "privateRoom": true,
+  "image": "https://static.koalabeast.com/images/thumbnail.png"
+}

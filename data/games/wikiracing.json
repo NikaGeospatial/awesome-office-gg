@@ -1,0 +1,26 @@
+{
+  "id": "wikiracing",
+  "name": "WikiRacing",
+  "url": "https://wiki-racing.com/",
+  "description": "Race from one Wikipedia article to another using only links in the article text. All players start on the same page.",
+  "status": "live",
+  "categories": [
+    "puzzle-typing",
+    "words-trivia"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 5,
+    "source": "site"
+  },
+  "checks": {
+    "round": "partly",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://wiki-racing.com/og-image.png"
+}

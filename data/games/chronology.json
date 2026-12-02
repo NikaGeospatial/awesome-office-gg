@@ -1,0 +1,26 @@
+{
+  "id": "chronology",
+  "name": "Chronology: Guess the Year",
+  "url": "https://chronologygame.com/multiplayer",
+  "description": "Pin the year of an event instead of a place. Everyone sees the same history clues and the closest guess wins.",
+  "status": "live",
+  "categories": [
+    "words-trivia",
+    "party"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 20,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://chronologygame.com/og-site.png"
+}

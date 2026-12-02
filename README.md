@@ -26,7 +26,7 @@ It started as a weekly one-hour Wednesday game session and a recurring problem: 
 we wrote down the ones that worked, and opened the list up to everyone.
 
 <!-- readme:stats -->
-**55 games** across **12 genres**, plus **4** in the Hall of Fame.
+**67 games** across **12 genres**, plus **4** in the Hall of Fame.
 <!-- /readme:stats -->
 
 <!-- readme:logos -->
@@ -38,9 +38,11 @@ we wrote down the ones that worked, and opened the list up to everyone.
 <a href="https://avalon-game.com"><img src="https://www.google.com/s2/favicons?domain=avalon-game.com&amp;sz=128" width="44" height="44" alt="Avalon" title="Avalon"></a>
 <a href="https://boardgamearena.com"><img src="https://www.google.com/s2/favicons?domain=boardgamearena.com&amp;sz=128" width="44" height="44" alt="Board Game Arena" title="Board Game Arena"></a>
 <a href="https://bonk.io"><img src="https://www.google.com/s2/favicons?domain=bonk.io&amp;sz=128" width="44" height="44" alt="Bonk.io" title="Bonk.io"></a>
+<a href="https://chronologygame.com/multiplayer"><img src="https://www.google.com/s2/favicons?domain=chronologygame.com&amp;sz=128" width="44" height="44" alt="Chronology: Guess the Year" title="Chronology: Guess the Year"></a>
 <a href="https://www.codenamesgame.com/play-online"><img src="https://www.google.com/s2/favicons?domain=www.codenamesgame.com&amp;sz=128" width="44" height="44" alt="Codenames" title="Codenames"></a>
 <a href="https://colonist.io"><img src="https://www.google.com/s2/favicons?domain=colonist.io&amp;sz=128" width="44" height="44" alt="Colonist.io" title="Colonist.io"></a>
 <a href="https://play-cs.com"><img src="https://www.google.com/s2/favicons?domain=play-cs.com&amp;sz=128" width="44" height="44" alt="CS 1.6 in browser" title="CS 1.6 in browser"></a>
+<a href="https://curvefever.pro/"><img src="https://www.google.com/s2/favicons?domain=curvefever.pro&amp;sz=128" width="44" height="44" alt="Curve Fever Pro" title="Curve Fever Pro"></a>
 <a href="https://diep.io"><img src="https://www.google.com/s2/favicons?domain=diep.io&amp;sz=128" width="44" height="44" alt="Diep.io" title="Diep.io"></a>
 <a href="https://fishbowl-game.com"><img src="https://www.google.com/s2/favicons?domain=fishbowl-game.com&amp;sz=128" width="44" height="44" alt="Fishbowl" title="Fishbowl"></a>
 <a href="https://garticphone.com"><img src="https://www.google.com/s2/favicons?domain=garticphone.com&amp;sz=128" width="44" height="44" alt="Gartic Phone" title="Gartic Phone"></a>
@@ -50,21 +52,31 @@ we wrote down the ones that worked, and opened the list up to everyone.
 <a href="https://kahoot.it"><img src="https://www.google.com/s2/favicons?domain=kahoot.it&amp;sz=128" width="44" height="44" alt="Kahoot!" title="Kahoot!"></a>
 <a href="https://kour.io"><img src="https://www.google.com/s2/favicons?domain=kour.io&amp;sz=128" width="44" height="44" alt="Kour.io" title="Kour.io"></a>
 <a href="https://krunker.io"><img src="https://www.google.com/s2/favicons?domain=krunker.io&amp;sz=128" width="44" height="44" alt="Krunker.io" title="Krunker.io"></a>
+<a href="https://makeitmeme.com/"><img src="https://www.google.com/s2/favicons?domain=makeitmeme.com&amp;sz=128" width="44" height="44" alt="Make it Meme" title="Make it Meme"></a>
+<a href="https://maponica.com/city-guesser?play=1"><img src="https://www.google.com/s2/favicons?domain=maponica.com&amp;sz=128" width="44" height="44" alt="Maponica: CityGuesser" title="Maponica: CityGuesser"></a>
+<a href="https://melodyfight.com/game/music-bluff"><img src="https://www.google.com/s2/favicons?domain=melodyfight.com&amp;sz=128" width="44" height="44" alt="Melody Fight: Music Bluff" title="Melody Fight: Music Bluff"></a>
 <a href="https://narrow.one"><img src="https://www.google.com/s2/favicons?domain=narrow.one&amp;sz=128" width="44" height="44" alt="Narrow One" title="Narrow One"></a>
 <a href="https://openfront.io"><img src="https://www.google.com/s2/favicons?domain=openfront.io&amp;sz=128" width="44" height="44" alt="OpenFront.io" title="OpenFront.io"></a>
+<a href="https://www.openguessr.com/"><img src="https://www.google.com/s2/favicons?domain=www.openguessr.com&amp;sz=128" width="44" height="44" alt="OpenGuessr" title="OpenGuessr"></a>
+<a href="https://playroom-game.com/palette/en/"><img src="https://www.google.com/s2/favicons?domain=playroom-game.com&amp;sz=128" width="44" height="44" alt="PALETTE" title="PALETTE"></a>
+<a href="https://panicpit.com/play"><img src="https://www.google.com/s2/favicons?domain=panicpit.com&amp;sz=128" width="44" height="44" alt="Panic Pit" title="Panic Pit"></a>
 <a href="https://www.pokernow.com"><img src="https://www.google.com/s2/favicons?domain=www.pokernow.com&amp;sz=128" width="44" height="44" alt="Poker Now · Texas Hold'em" title="Poker Now · Texas Hold'em"></a>
+<a href="https://towncord.com/rewind"><img src="https://www.google.com/s2/favicons?domain=towncord.com&amp;sz=128" width="44" height="44" alt="Rewind" title="Rewind"></a>
 <a href="https://setwithfriends.com"><img src="https://www.google.com/s2/favicons?domain=setwithfriends.com&amp;sz=128" width="44" height="44" alt="Set with Friends" title="Set with Friends"></a>
 <a href="https://shellshock.io"><img src="https://www.google.com/s2/favicons?domain=shellshock.io&amp;sz=128" width="44" height="44" alt="Shell Shockers" title="Shell Shockers"></a>
 <a href="https://skribbl.io"><img src="https://www.google.com/s2/favicons?domain=skribbl.io&amp;sz=128" width="44" height="44" alt="Skribbl.io" title="Skribbl.io"></a>
 <a href="https://slither.io"><img src="https://www.google.com/s2/favicons?domain=slither.io&amp;sz=128" width="44" height="44" alt="Slither.io" title="Slither.io"></a>
 <a href="https://smashkarts.io"><img src="https://www.google.com/s2/favicons?domain=smashkarts.io&amp;sz=128" width="44" height="44" alt="Smash Karts" title="Smash Karts"></a>
+<a href="https://tableparty.io/worldguess"><img src="https://www.google.com/s2/favicons?domain=tableparty.io&amp;sz=128" width="44" height="44" alt="Somewhere" title="Somewhere"></a>
 <a href="https://sleepingbeastgames.com/projects/spaceteam/"><img src="https://www.google.com/s2/favicons?domain=sleepingbeastgames.com&amp;sz=128" width="44" height="44" alt="Spaceteam" title="Spaceteam"></a>
 <a href="https://spyfall.adrianocola.com"><img src="https://www.google.com/s2/favicons?domain=spyfall.adrianocola.com&amp;sz=128" width="44" height="44" alt="Spyfall" title="Spyfall"></a>
 <a href="https://squabble.me"><img src="https://www.google.com/s2/favicons?domain=squabble.me&amp;sz=128" width="44" height="44" alt="Squabble" title="Squabble"></a>
+<a href="https://tagpro.koalabeast.com/groups"><img src="https://www.google.com/s2/favicons?domain=tagpro.koalabeast.com&amp;sz=128" width="44" height="44" alt="TagPro" title="TagPro"></a>
 <a href="https://tetr.io"><img src="https://www.google.com/s2/favicons?domain=tetr.io&amp;sz=128" width="44" height="44" alt="TETR.IO" title="TETR.IO"></a>
 <a href="https://play.typeracer.com"><img src="https://www.google.com/s2/favicons?domain=play.typeracer.com&amp;sz=128" width="44" height="44" alt="TypeRacer" title="TypeRacer"></a>
 <a href="https://venge.io"><img src="https://www.google.com/s2/favicons?domain=venge.io&amp;sz=128" width="44" height="44" alt="Venge.io" title="Venge.io"></a>
 <a href="https://www.wavelength.zone"><img src="https://www.google.com/s2/favicons?domain=www.wavelength.zone&amp;sz=128" width="44" height="44" alt="Wavelength" title="Wavelength"></a>
+<a href="https://wiki-racing.com/"><img src="https://www.google.com/s2/favicons?domain=wiki-racing.com&amp;sz=128" width="44" height="44" alt="WikiRacing" title="WikiRacing"></a>
 <a href="https://www.wolfy.net"><img src="https://www.google.com/s2/favicons?domain=www.wolfy.net&amp;sz=128" width="44" height="44" alt="Wolfy" title="Wolfy"></a>
 <a href="https://yohoho.io"><img src="https://www.google.com/s2/favicons?domain=yohoho.io&amp;sz=128" width="44" height="44" alt="Yohoho.io" title="Yohoho.io"></a>
 <a href="https://zombsroyale.io"><img src="https://www.google.com/s2/favicons?domain=zombsroyale.io&amp;sz=128" width="44" height="44" alt="Zombs Royale" title="Zombs Royale"></a>
