@@ -19,7 +19,7 @@
   },
   "checks": {
     "round": "yes",
-    "free": "yes",
+    "free": "partly",
     "easy": "yes"
   },
   "privateRoom": true,

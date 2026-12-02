@@ -1,0 +1,26 @@
+{
+  "id": "holloway",
+  "name": "Holloway",
+  "url": "https://superglue.games/games/holloway/",
+  "description": "Explore a house that rearranges itself. Collect sigils, seal the door and escape together.",
+  "status": "live",
+  "categories": [
+    "co-op",
+    "puzzle-typing"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 10,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "partly",
+    "easy": "partly"
+  },
+  "privateRoom": true,
+  "image": "https://superglue.games/covers/holloway.webp"
+}

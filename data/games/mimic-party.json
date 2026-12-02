@@ -1,0 +1,26 @@
+{
+  "id": "mimic-party",
+  "name": "Mimic Party",
+  "url": "https://mimicparty.me/online",
+  "description": "Imitate four sounds into your mic and compare timing and pitch scores with friends.",
+  "status": "live",
+  "categories": [
+    "party",
+    "puzzle-typing"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 5,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true,
+  "image": "https://mimicparty.me/opengraph-image"
+}

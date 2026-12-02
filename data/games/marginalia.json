@@ -1,0 +1,25 @@
+{
+  "id": "marginalia",
+  "name": "Marginalia",
+  "url": "https://caperarcade.com/marginalia/",
+  "description": "Reach for gold in an illuminated manuscript. If two players reach at once, the stash rolls to the next page.",
+  "status": "live",
+  "categories": [
+    "party",
+    "strategy"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 6,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true
+}

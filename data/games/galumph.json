@@ -1,0 +1,25 @@
+{
+  "id": "galumph",
+  "name": "Galumph",
+  "url": "https://caperarcade.com/galumph/",
+  "description": "Each player works one leg of a walking machine. Coordinate your steps to carry a water barrel uphill.",
+  "status": "live",
+  "categories": [
+    "co-op",
+    "arcade-physics"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 1,
+    "max": 4,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "yes",
+    "easy": "yes"
+  },
+  "privateRoom": true
+}

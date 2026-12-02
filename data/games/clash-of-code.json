@@ -1,0 +1,26 @@
+{
+  "id": "clash-of-code",
+  "name": "Clash of Code",
+  "url": "https://www.codingame.com/multiplayer/clashofcode",
+  "description": "Race coworkers to solve a short coding puzzle. Try the fastest solution, code golf, or reverse the prompt from examples.",
+  "status": "live",
+  "categories": [
+    "puzzle-typing",
+    "strategy"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 2,
+    "max": 8,
+    "source": "approx"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "partly",
+    "easy": "partly"
+  },
+  "privateRoom": true,
+  "image": "https://files.codingame.com/codingame/codingame_share_pics_new.png"
+}

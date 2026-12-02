@@ -1,0 +1,26 @@
+{
+  "id": "fire-the-vibecoder",
+  "name": "Fire the Vibecoder",
+  "url": "https://superglue.games/games/fire-the-vibecoder/",
+  "description": "Bluff your way through a fictional software sprint while the team tries to uncover the hidden vibecoder.",
+  "status": "live",
+  "categories": [
+    "party",
+    "social-deduction"
+  ],
+  "platforms": [
+    "browser"
+  ],
+  "players": {
+    "min": 3,
+    "max": 10,
+    "source": "site"
+  },
+  "checks": {
+    "round": "yes",
+    "free": "partly",
+    "easy": "partly"
+  },
+  "privateRoom": true,
+  "image": "https://superglue.games/covers/vibecoder.webp"
+}
