@@ -15,6 +15,7 @@ const text = [g.name, ...g.categories.map((c) => CATEGORIES[c])].join(" ").toLow
 
 <article
   class:list={["card", { closed }]}
+  data-gameplay-gif={g.gameplayGif}
   data-cats={g.categories.join(" ")}
   data-plats={g.platforms.join(" ")}
   data-status={g.status}

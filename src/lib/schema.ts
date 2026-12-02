@@ -85,6 +85,7 @@ export const GameSchema = z
     openLobby: z.boolean().optional(),
     hallOfFame: z.boolean().optional(),
     image: httpsUrl("image").optional(),
+    gameplayGif: httpsUrl("gameplayGif").optional(),
     logo: httpsUrl("logo").optional(),
   })
   .strict()

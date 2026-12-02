@@ -23,5 +23,6 @@
   },
   "privateRoom": true,
   "image": "https://cdn.akamai.steamstatic.com/steam/apps/945360/header.jpg",
-  "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/63/39/7c6339b6-8c2f-02a6-6c8f-b8e6d6a71660/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+  "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/63/39/7c6339b6-8c2f-02a6-6c8f-b8e6d6a71660/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "gameplayGif": "https://www.innersloth.com/wp-content/uploads/2024/12/phantom-gif.gif"
 }

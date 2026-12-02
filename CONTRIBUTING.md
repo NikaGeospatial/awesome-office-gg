@@ -96,6 +96,7 @@ One file per game in `data/games/`, named `<id>.json`. The machine-readable vers
 | `openLobby` | Optional. `true` for .io-style games where you join a public server. The card shows "Open lobby". |
 | `hallOfFame` | Optional. See above. |
 | `image` | Optional. A banner for the card. **Hotlink the game's own official share image** (its `og:image`) or official store art. Never commit image files, never use screenshots you took, never use a third party's re-host. No image? Omit it; the card shows a coloured tile. |
+| `gameplayGif` | Optional. Direct HTTPS link to a gameplay GIF published by the game’s developer. Used only in the dice picker. Leave it out if there is no official GIF. |
 | `logo` | Optional. Defaults to the site's favicon. Only set it for sites whose favicon is missing or poor (e.g. a phone-app listing). |
 
 ### Where player counts come from (`players.source`)
