@@ -2,7 +2,7 @@
   "id": "spaceteam",
   "name": "Spaceteam",
   "url": "https://sleepingbeastgames.com/projects/spaceteam/",
-  "description": "Shout instructions to fly a spaceship together. Cooperative phone game.",
+  "description": "Each player needs a phone or tablet. Read instructions aloud so teammates can operate the right controls before time runs out.",
   "status": "download",
   "categories": [
     "co-op",
@@ -14,7 +14,7 @@
   "players": {
     "min": 2,
     "max": 8,
-    "source": "approx"
+    "source": "site"
   },
   "checks": {
     "round": "yes",
