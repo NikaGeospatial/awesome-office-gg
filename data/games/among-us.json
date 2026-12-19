@@ -2,7 +2,7 @@
   "id": "among-us",
   "name": "Among Us",
   "url": "https://apps.apple.com/app/id1351168404",
-  "description": "Find the impostor before the ship is sabotaged. Free on phones; private lobbies need no account.",
+  "description": "Finish tasks and vote out impostors. Guests are limited to Quick Chat, so agree on how to discuss votes before starting.",
   "status": "download",
   "categories": [
     "social-deduction",
@@ -14,7 +14,7 @@
   "players": {
     "min": 4,
     "max": 15,
-    "source": "rules"
+    "source": "site"
   },
   "checks": {
     "round": "yes",
