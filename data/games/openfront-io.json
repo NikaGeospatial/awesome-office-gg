@@ -2,7 +2,7 @@
   "id": "openfront-io",
   "name": "OpenFront.io",
   "url": "https://openfront.io",
-  "description": "Real-time territory conquest: expand, ally and betray.",
+  "description": "Expand your territory and negotiate alliances. Hosts can set the player limit for unlisted private lobbies.",
   "status": "live",
   "categories": [
     "strategy"
@@ -12,8 +12,8 @@
   ],
   "players": {
     "min": 2,
-    "max": 100,
-    "source": "approx"
+    "max": 1000,
+    "source": "site"
   },
   "checks": {
     "round": "yes",
